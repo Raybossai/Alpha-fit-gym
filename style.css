@@ -1,0 +1,102 @@
+/* ---------- RESET & BASE ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:#111;
+  background:#0f0f10;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+/* ---------- LAYOUT UTILS ---------- */
+.container{width:95%;max-width:1150px;margin:0 auto}
+.section{padding:64px 0}
+.section-title{font-size:28px;color:#fff;margin-bottom:8px;font-weight:800;font-family:"Playfair Display",serif}
+.section-sub{color:#c7c7c7;margin-bottom:28px}
+
+/* ---------- NAV ---------- */
+.nav{position:sticky;top:0;z-index:60;background:linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.25));backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:800;color:#fff;font-size:20px;text-decoration:none}
+.brand span{color:#ff6b6b}
+.nav-links{list-style:none;display:flex;gap:14px;align-items:center}
+.nav-links a{color:#ddd;text-decoration:none;padding:8px 12px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{background:rgba(255,255,255,0.03);color:#fff}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+.btn.primary{background:linear-gradient(90deg,#ff6b6b,#ffb86b);color:#111}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#fff}
+.btn-block{display:block;width:100%;text-align:center}
+
+/* mobile nav toggle */
+.nav-toggle{display:none;background:none;border:0;cursor:pointer}
+.nav-toggle span{display:block;width:22px;height:2px;background:#fff;margin:4px 0;border-radius:2px}
+
+/* ---------- HERO ---------- */
+.hero{padding:84px 0 56px;background:
+linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.65));}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+.hero-left h1{font-size:44px;color:#fff;line-height:1.02;margin-bottom:10px;font-weight:800}
+.lead{color:#ddd;margin-bottom:18px}
+.accent{color:#ff6b6b}
+.hero-cta .btn{margin-right:12px}
+.stats{display:flex;gap:18px;margin-top:26px;color:#ddd}
+.stats div{background:rgba(255,255,255,0.03);padding:10px 14px;border-radius:10px;text-align:center}
+.stats strong{display:block;color:#fff;font-size:18px}
+
+/* hero image card */
+.card-glow{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,0.6);transform:translateY(-10px)}
+.card-glow img{display:block;width:100%;height:420px;object-fit:cover}
+.card-label{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,0.5);color:#fff;padding:6px 10px;border-radius:8px;font-weight:700}
+
+/* ---------- GRIDS ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.program,.trainer-card,.price-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);color:#eaeaea}
+
+/* program */
+.program .icon{font-size:26px;margin-bottom:8px;color:#ffb86b}
+
+/* trainer */
+.trainer-card img{width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+.trainer-card h4{margin-bottom:6px}
+.trainer-social a{margin-right:8px;color:#ddd}
+
+/* pricing */
+.price-card{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.price-card .tag{background:#111;padding:6px 10px;border-radius:8px;color:#fff;font-weight:700}
+.price-card h3{font-size:20px;color:#fff}
+.price-card ul{list-style:disc;margin-left:18px;color:#cfcfcf}
+.price-card.featured{transform:scale(1.03);box-shadow:0 20px 60px rgba(255,107,107,0.07);border:1px solid rgba(255,107,107,0.12)}
+
+/* testimonials */
+.testimonials blockquote{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:14px;color:#ddd;font-style:italic}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:start}
+.contact-info .contact-list{list-style:none;margin-top:10px;color:#ddd}
+.contact-list li{margin-bottom:8px;display:flex;gap:10px;align-items:center}
+.contact-form label{display:block;margin-bottom:12px;color:#ddd;font-weight:600}
+.contact-form input,.contact-form textarea,.contact-form select{
+  width:100%;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:#fff
+}
+.form-msg{margin-top:12px;color:#bfffb0}
+
+/* footer */
+.footer{padding:18px 0;background:#070707;border-top:1px solid rgba(255,255,255,0.02);color:#888}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .card-glow img{height:320px}
+  .contact-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none;position:absolute;right:18px;top:62px;background:rgba(10,10,10,0.95);padding:18px;border-radius:12px;flex-direction:column;width:220px}
+  .nav-toggle{display:block}
+}
+@media (max-width:600px){
+  .grid-3{grid-template-columns:1fr}
+  .hero-left h1{font-size:28px}
+  .nav-toggle{display:block}
+}
